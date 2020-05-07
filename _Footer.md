@@ -29,9 +29,9 @@
 <li> Decided to work on the small dataset
 <li> Converted the audio data (mp3) to mel-spectrogram
 <li> CNN using mfcc
-<ul>
 <li> To Do:
 <ul>
-<li> Improvements for CNN
-<li> CNN and RNN, CRNN, or CNN and RNN in Parallel
-<li> CNN using mel-spectrogram
+<li> Improvements for CNN </li>
+<li> CNN and RNN, CRNN, or CNN and RNN in Parallel </li>
+<li> CNN using mel-spectrogram </li>
+</ui>
