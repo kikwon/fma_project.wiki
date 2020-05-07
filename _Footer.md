@@ -1,11 +1,10 @@
 # Meetings
 ## April 23, 2020
-<ul>
 <li>Discussed the project details and what problems we want to do using the FMA dataset
 <ul>
 <li>genre classifications</li>
 <li>popularity regression</li>
-</li>
+</ul>
 
 <li>Created a GitHub repo
 <li>To Do:
@@ -18,12 +17,12 @@
 </ul>
 
 ## April 26-28, 2020
-<li>Collectively worked on project proposal
-<li> To Do:
+<li>Collectively worked on project proposal</li>
+<li> To Do:</li>
 <ul>
 <li>Start looking at data: EDA, preprocessing </li>
 </ul>
-</li>
+
 </ul>
 
 ## April 30-May 7, 2020
