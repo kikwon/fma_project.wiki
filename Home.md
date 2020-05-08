@@ -1,1 +1,1 @@
-FMA: Genre Classification with CNN Project
+FMA Project: Genre Classification and Popularity Regression
