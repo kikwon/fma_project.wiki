@@ -1,1 +1,1 @@
-FMA: Genre Classification with CNN proejct
+FMA: Genre Classification with CNN Project
