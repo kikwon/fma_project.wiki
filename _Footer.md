@@ -38,5 +38,6 @@
 
 ## May 7, 2020 (Professor's comments) 
 <li> One idea at one slide (slide 2 and 5)
+<li> Multiple spectrograms of each genre
 <li> Create a well-built baseline model
 <li> Metrics for individual works
