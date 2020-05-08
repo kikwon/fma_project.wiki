@@ -1,2 +1,1 @@
-Welcome to the fma_project wiki!
-Apr. 23. 2020
+FMA: Genre Classification with CNN proejct
